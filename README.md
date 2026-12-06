@@ -25,3 +25,9 @@ Sistem pembayaran SPP, dibangun untuk menyederhanakan pelacakan SPP dan pelapora
 
 ### Dokumentasi Berbasis AI (AI-Augmented)
 Meskipun logika inti dari aplikasi ini dibangun secara manual, proses **dokumentasi, analisis sistem, dan strategi pemeliharaan** dikelola menggunakan **alur kerja AI-Augmented** untuk memastikan standar profesional dan iterasi yang cepat.
+
+---
+
+## Butuh Sistem Pembayaran Sekolah Serupa?
+
+Sistem ini menyederhanakan pelacakan SPP dan pelaporan keuangan untuk institusi pendidikan. Butuh sistem serupa untuk sekolah Anda? Konsultasikan lewat WhatsApp: [Hubungi Mohef Tech](https://wa.me/6282336744354).
